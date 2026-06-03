@@ -1,0 +1,7 @@
+{
+  "name": "rstest-rpc-closed-repro",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "rstest run" },
+  "devDependencies": { "@rstest/core": "^0.10.3" }
+}
